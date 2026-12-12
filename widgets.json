@@ -7,8 +7,8 @@
 {"type": "world", "bg": "#2563EB", "fg": "#FFFFFF", "alpha": 70, "font": 2, "size": 32, "text": "Asia/Dubai"},
 {"type": "battery", "bg": "#052E21", "fg": "#5CFF9D", "alpha": 100, "font": 0, "size": 36, "text": ""},
 {"type": "year", "bg": "#7C3AED", "fg": "#FFFFFF", "alpha": 70, "font": 0, "size": 36, "text": ""},
-{"type": "countdown", "bg": "#EA580C", "fg": "#FFFFFF", "alpha": 100, "font": 0, "size": 48, "text": "1/1/2027 Naya saal"},
+{"type": "countdown", "bg": "#EA580C", "fg": "#FFFFFF", "alpha": 100, "font": 0, "size": 48, "text": "1/1/2027 New Year"},
 {"type": "todo", "bg": "#FFF3B0", "fg": "#3A2E00", "alpha": 100, "font": 0, "size": 36, "text": ""},
-{"type": "text", "bg": "#DB2777", "fg": "#FFFFFF", "alpha": 40, "font": 4, "size": 36, "text": "Chhota kadam bhi kadam hai"},
+{"type": "text", "bg": "#DB2777", "fg": "#FFFFFF", "alpha": 40, "font": 4, "size": 36, "text": "Small steps count"},
 {"type": "clock", "bg": "#000000", "fg": "#3CE0C8", "alpha": 0, "font": 2, "size": 56, "text": ""}
 ]
