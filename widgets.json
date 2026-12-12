@@ -1,0 +1,14 @@
+[
+{"type": "clock", "bg": "#FFFFFF", "fg": "#FFFFFF", "alpha": 15, "font": 3, "size": 56, "text": ""},
+{"type": "datetime", "bg": "#14111F", "fg": "#FFFFFF", "alpha": 100, "font": 0, "size": 32, "text": ""},
+{"type": "date", "bg": "#F5F1E8", "fg": "#1B1B24", "alpha": 100, "font": 1, "size": 36, "text": ""},
+{"type": "day", "bg": "#000000", "fg": "#FFFFFF", "alpha": 40, "font": 1, "size": 32, "text": ""},
+{"type": "analog", "bg": "#FFFFFF", "fg": "#FFFFFF", "alpha": 20, "font": 0, "size": 36, "text": ""},
+{"type": "world", "bg": "#2563EB", "fg": "#FFFFFF", "alpha": 70, "font": 2, "size": 32, "text": "Asia/Dubai"},
+{"type": "battery", "bg": "#052E21", "fg": "#5CFF9D", "alpha": 100, "font": 0, "size": 36, "text": ""},
+{"type": "year", "bg": "#7C3AED", "fg": "#FFFFFF", "alpha": 70, "font": 0, "size": 36, "text": ""},
+{"type": "countdown", "bg": "#EA580C", "fg": "#FFFFFF", "alpha": 100, "font": 0, "size": 48, "text": "1/1/2027 Naya saal"},
+{"type": "todo", "bg": "#FFF3B0", "fg": "#3A2E00", "alpha": 100, "font": 0, "size": 36, "text": ""},
+{"type": "text", "bg": "#DB2777", "fg": "#FFFFFF", "alpha": 40, "font": 4, "size": 36, "text": "Chhota kadam bhi kadam hai"},
+{"type": "clock", "bg": "#000000", "fg": "#3CE0C8", "alpha": 0, "font": 2, "size": 56, "text": ""}
+]
